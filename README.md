@@ -6,17 +6,26 @@ An unofficial project, not affiliated with or endorsed by Anthropic.
 
 ## Install
 
-Needs macOS 14 or later and the Xcode Command Line Tools (`xcode-select --install`).
+Paste this into Terminal. Run it again to update.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/ritch/deckhand/main/install.sh | bash
+```
+
+Needs macOS 14 or later, on Apple silicon or Intel. Deckhand appears in the menu bar, not the Dock.
+
+The app isn't notarized by Apple, so a copy downloaded with a browser is blocked when you open it. Use the command above, or build it yourself.
+
+### Build from source
+
+Needs the Xcode Command Line Tools (`xcode-select --install`).
 
 ```bash
 git clone https://github.com/ritch/deckhand.git
 cd deckhand
 ./build.sh
-cp -R Deckhand.app /Applications/
-open /Applications/Deckhand.app
+open Deckhand.app
 ```
-
-Deckhand appears in the menu bar, not the Dock. To update, quit it, run `git pull`, then build and copy it again.
 
 ## Your data
 
@@ -29,6 +38,7 @@ Costs are API list prices from `Pricing.swift`. On a usage-based seat they track
 
 - Check the core: `swift run -c release deckhand-check`
 - Compare against real transcripts: `swift run -c release deckhand-check ~/.claude/projects`
+- Build a release: `./release.sh`, then upload `dist/Deckhand.zip` to a new GitHub release
 
 `Transcript.swift` is the only code that knows the transcript format, which Claude Code may change in any release.
 

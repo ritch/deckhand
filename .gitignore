@@ -2,3 +2,4 @@
 Deckhand.app/
 .DS_Store
 *.sqlite*
+dist/
