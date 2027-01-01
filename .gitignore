@@ -1,0 +1,4 @@
+.build/
+Deckhand.app/
+.DS_Store
+*.sqlite*
