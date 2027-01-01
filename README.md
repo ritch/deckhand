@@ -4,6 +4,12 @@ A menu bar app that lists your Claude Code sessions, sorts them into projects, k
 
 An unofficial project, not affiliated with or endorsed by Anthropic.
 
+![Deckhand sorting sessions into projects, then by cost](docs/demo.gif)
+
+<img src="docs/menu.png" width="330" alt="The menu bar panel: agent hours per human hour, cost today by model, and recent sessions">
+
+Pictures show sample data. [Full-size window](docs/manager.png).
+
 ## Install
 
 Paste this into Terminal. Run it again to update.
