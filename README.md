@@ -12,15 +12,25 @@ Pictures show sample data. [Full-size window](docs/manager.png).
 
 ## Install
 
-Paste this into Terminal. Run it again to update.
+Paste this into Claude Code:
+
+```text
+Install Deckhand, a Mac menu bar app, from https://github.com/ritch/deckhand
+Read install.sh in that repo first and tell me in one or two sentences what it does.
+If it looks safe, run it, then tell me where to find the app.
+```
+
+Claude reads the installer before running it, and asks for your permission as usual. Paste it again to update.
+
+Needs macOS 14 or later, on Apple silicon or Intel. Deckhand appears in the menu bar, not the Dock.
+
+### From Terminal
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/ritch/deckhand/main/install.sh | bash
 ```
 
-Needs macOS 14 or later, on Apple silicon or Intel. Deckhand appears in the menu bar, not the Dock.
-
-The app isn't notarized by Apple, so a copy downloaded with a browser is blocked when you open it. Use the command above, or build it yourself.
+The app isn't notarized by Apple, so a copy downloaded with a browser is blocked when you open it. Use the prompt or the command, or build it yourself.
 
 ### Build from source
 
